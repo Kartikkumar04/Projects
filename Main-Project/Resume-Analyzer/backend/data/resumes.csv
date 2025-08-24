@@ -1,0 +1,5 @@
+id,title,company,description,skills
+1,"Senior Data Scientist","TechCorp","We're looking for an experienced Data Scientist with strong Python and machine learning skills.","Python,Machine Learning,NLP,Pandas,Scikit-learn"
+2,"Frontend Developer","WebSolutions","Join our team to build amazing user interfaces with React.","JavaScript,React,HTML,CSS,REST APIs"
+3,"ML Engineer","AI Innovations","Develop cutting-edge machine learning models for our products.","Python,Machine Learning,TensorFlow,PyTorch,SQL"
+4,"Full Stack Developer","Digital Creations","Work on both frontend and backend systems.","JavaScript,React,Node.js,Python,SQL"

@@ -1,0 +1,4 @@
+id,text,category
+1,"John Doe\nSenior Data Scientist\n5+ years experience in Python, Machine Learning, and NLP\n\nSkills:\n- Python (Pandas, NumPy, Scikit-learn)\n- TensorFlow, PyTorch\n- SQL, NoSQL\n- Data Visualization (Matplotlib, Seaborn)\n\nEducation:\nMS in Computer Science, Stanford University","Data Science"
+2,"Jane Smith\nFrontend Developer\n3 years experience in React and JavaScript\n\nSkills:\n- React.js, Redux\n- HTML5, CSS3, JavaScript (ES6+)\n- REST APIs\n- Git, Webpack\n\nEducation:\nBS in Computer Science, MIT","Web Development"
+3,"Kartik Kumar\nStudent at Career Point University Hamirpur,\n HTML, CSS, C, C++, JavaScript", "Mern Stack"
